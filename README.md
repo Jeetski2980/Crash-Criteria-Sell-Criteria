@@ -10,15 +10,15 @@ This signal is based on four classic crash indicators. It aims to detect panic-d
 
 Conditions:
 
-SPY drops at least 6% from its 12-bar high
+1) SPY drops at least 6% from its 12-bar high
 
-At least one daily drop ≥ 3% in the last 12 bars
+2) At least one daily drop ≥ 3% in the last 12 bars
 
-At least two daily drops ≥ 1.75% in the last 14 bars
+3) At least two daily drops ≥ 1.75% in the last 14 bars
 
-Volume spike: 14-bar average volume ≥ 1.15× 30-bar average
+4) Volume spike: 14-bar average volume ≥ 1.15× 30-bar average
 
-These conditions detect fear and panic-based selling in high-volume environments — a common sign of capitulation or crash events.
+5) These conditions detect fear and panic-based selling in high-volume environments — a common sign of capitulation or crash events.
 
  Sell Signal (Euphoric Rebound Detector)
 
@@ -26,15 +26,15 @@ This signal detects overextended rallies following major rebounds. It attempts t
 
 Strict Sell Conditions:
 
-SPY rebounded ≥ 6% from its 20-bar low
+1) SPY rebounded ≥ 6% from its 20-bar low
 
-At least one daily gain ≥ 3% in last 15 bars
+2) At least one daily gain ≥ 3% in last 15 bars
 
-At least one daily gain ≥ 1.75% in last 10 bars
+3) At least one daily gain ≥ 1.75% in last 10 bars
 
-SPY is ≥ 8% above its 12-week low (60 bars)
+4) SPY is ≥ 8% above its 12-week low (60 bars)
 
-SPY has broken its 100-week high (500-bar high)
+5) SPY has broken its 100-week high (500-bar high)
 
 These criteria confirm strong rallies, euphoric buying, and new highs — the classic signs of short-term topping behavior.
 
@@ -45,21 +45,21 @@ To avoid selling too early after a crash, the SELL model has adaptive thresholds
 
 Relaxed rules activate only if:
 
-80 bars have passed since the 52-week low
+1) 80 bars have passed since the 52-week low
 
-A daily drop of ≥ -1.75% occurs (which toggles relaxed mode ON or OFF)
+2) A daily drop of ≥ -1.75% occurs (which toggles relaxed mode ON or OFF)
 
  Relaxed Sell Conditions:
 
-SPY rebounded ≥ 2.7% from 20-bar low
+1) SPY rebounded ≥ 2.7% from 20-bar low
 
-At least one daily gain ≥ 1.20% in last 15 bars
+2) At least one daily gain ≥ 1.20% in last 15 bars
 
-At least one daily gain ≥ 0.85% in last 10 bars
+3) At least one daily gain ≥ 0.85% in last 10 bars
 
-SPY is ≥ 4.5% above its 12-week low
+4) SPY is ≥ 4.5% above its 12-week low
 
-SPY is within 3.75% of the 100-week high (doesn’t need to break it)
+5) SPY is within 3.75% of the 100-week high (doesn’t need to break it)
 
 This mode is ideal for post-crash markets where rallies are strong but volatile, and we want to exit closer to the peak without demanding a full breakout.
 

@@ -1,6 +1,6 @@
-const ALPHA_API_KEY = "FZQ7NMPM8KD0JK6F";
-const TWELVE_API_KEY = "24af32924ae0403dae2dc943f062b148";
-const EMAIL = "jeetanil28@gmail.com";
+const ALPHA_API_KEY = "";
+const TWELVE_API_KEY = "";
+const EMAIL = "";
 
 function checkSPYBuySellSignal() {
   const data = fetchSPYData();

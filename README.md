@@ -7,6 +7,8 @@ This document explains a rule-based TradingView script that generates BUY and SE
 <img width="1914" height="900" alt="spy-signals png" src="https://github.com/user-attachments/assets/171af3cf-66c6-438b-96ae-5b6fafe5bbf1" />
 *Actual TradingView Backtest screenshot
 
+* Average return per trade: 17.86%
+
 ## Buy Signal (Crash Detector)
 
 This signal is based on four classic crash indicators. It aims to detect panic-driven selloffs and identify potential market bottoms where a rebound may follow.
